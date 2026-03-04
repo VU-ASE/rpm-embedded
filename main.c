@@ -157,8 +157,8 @@ void main(void) {
 
   // Set the reference voltage for the only DAC (used by both CMP1 and CMP2)
   // value is between 0 and 255, where 0 is 0V and 255 is 5V
-  DAC2_SetOutput(128); // ~ 2.5V reference voltage
-
+  DAC2_SetOutput(168); // ~ 3.3V reference voltage
+  
   // Interrupts and callback registration
   INTERRUPT_GlobalInterruptEnable();
   CMP1_InterruptCallbackRegister(OnCmp1Edge);
@@ -184,3 +184,4 @@ void main(void) {
     __delay_ms(1);
   }
 }
+
